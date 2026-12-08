@@ -1,0 +1,20 @@
+# Rules of Engagement (RoE)
+
+## 1. Test Windows
+* **Authorized Testing Hours:** Daily between `09:00 AM – 06:00 PM IST` within the isolated virtual lab.
+* **Prohibited Testing:** Any automated scanning outside designated hours or against external IPs.
+
+## 2. Evidence Handling & Data Protection
+* All screenshots, logs, and proof-of-concept (PoC) payloads must be stored in an encrypted local folder.
+* Any sensitive data discovered during testing must be redacted in the final report and deleted securely upon completion.
+
+## 3. Escalation Matrix
+* **Primary Contact (Lab Owner):** `[Unga Peru / Student Name]`
+* **Emergency Escalation:** If a critical vulnerability or unintended system behavior occurs, immediately pause testing and document the exact timestamp and payload used.
+
+## 4. Stop Conditions (Safe Stopping Rules)
+Testing must be **immediately halted** if any of the following conditions occur:
+1. The target virtual machine crashes, freezes, or becomes unresponsive (unintended DoS).
+2. Traffic accidentally routes outside the isolated host-only network (`192.168.56.0/24`).
+3. Corruption or accidental deletion of core operating system files occurs.
+4.
