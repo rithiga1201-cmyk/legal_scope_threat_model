@@ -1,0 +1,7 @@
+# Authorized Lab Asset Inventory
+
+| Asset ID | Asset Name | IP Address / Host | Trust Boundary | Identities / Roles | Data Classification | Attack Surface |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **AST-01** | Vulnerable Web App | `192.168.56.101` | DMZ / External Lab Zone | Anonymous User, Registered User, Admin | Public, Internal | HTTP/HTTPS Web Forms, Login Page, File Upload |
+| **AST-02** | Backend Database | `192.168.56.102` | Internal Restricted Zone | DB Admin, App Service Account | Confidential (PII, Password Hashes) | SQL Port 3306 (Internal Network Only) |
+| **AST-03** | Testing Machine (Kali) | `192.168.56.105` | Tester Zone | Security Tester | Internal (Test Logs, Evidence) | N/A (Source of Authorized Traffic) |
